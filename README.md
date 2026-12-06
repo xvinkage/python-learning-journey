@@ -84,6 +84,8 @@ I am learning python by working through the Udemy course [100 Days of Code: The 
 -   [Day 74] Aggregate and Merge Data with Pandas
 -   [Day 75] Resampling and Visualizing Time Series
 -   [Day 76] Beautiful Plotly Chart & Analysing the Android App Store
+-   [Day 77] Computation with NumPy and N-Dimensional Arrays
+
 
 
 
