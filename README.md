@@ -86,6 +86,7 @@ I am learning python by working through the Udemy course [100 Days of Code: The 
 -   [Day 76] Beautiful Plotly Chart & Analysing the Android App Store
 -   [Day 77] Computation with NumPy and N-Dimensional Arrays
 -   [Day 78] Linear Regression and Data Visualization with Seaborn
+-   [Day 79] Analyzing the Nobel Prize with Plotly, Matplotlib and Seaborn
 
 
 
