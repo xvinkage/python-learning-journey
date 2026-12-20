@@ -1,4 +1,4 @@
-from morse_data import MORSE_CODE_DICT
+from morse_data import MORSE_CODE_DICT, DECODE_MORSE
 
 
 def string_to_convert():
@@ -18,12 +18,20 @@ def text_to_morse(text):
         print(f"The following characters are unsupported and couldnt be encoded {" ".join(unsupported_char)}")
     return " ".join(encoded_text)
 
-def decode_morse(morse):
-    pass
+
+def decode_message(morse):
+    decoded_text = []
+    for char in morse.split(" "):
+        if char == "":
+            continue
+        elif char in DECODE_MORSE:
+            decoded_text.append(DECODE_MORSE[char])
+    return "".join(decoded_text)
+
 
 def main():
     text = string_to_convert()
-    print(text_to_morse(text))
+    print(decode_message(text))
 
 
 if __name__ == "__main__":
